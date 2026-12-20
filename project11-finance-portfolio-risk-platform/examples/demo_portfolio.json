@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "kind": "portfolio",
+  "data": {
+    "name": "Demo Balanced Portfolio",
+    "base_currency": "USD",
+    "cash": 8500.0,
+    "positions": [
+      {
+        "asset": {
+          "ticker": "ACME",
+          "name": "Acme Technologies",
+          "asset_class": "equity",
+          "sector": "Technology",
+          "currency": "USD"
+        },
+        "quantity": 120.0,
+        "average_cost": 145.0,
+        "current_price": 182.5
+      },
+      {
+        "asset": {
+          "ticker": "GLOB",
+          "name": "Globex Financial",
+          "asset_class": "equity",
+          "sector": "Financials",
+          "currency": "USD"
+        },
+        "quantity": 200.0,
+        "average_cost": 62.0,
+        "current_price": 71.25
+      },
+      {
+        "asset": {
+          "ticker": "HLTH",
+          "name": "Helix Health",
+          "asset_class": "equity",
+          "sector": "Healthcare",
+          "currency": "USD"
+        },
+        "quantity": 90.0,
+        "average_cost": 210.0,
+        "current_price": 196.4
+      },
+      {
+        "asset": {
+          "ticker": "BNDX",
+          "name": "Aggregate Bond Fund",
+          "asset_class": "bond",
+          "sector": "Fixed Income",
+          "currency": "USD"
+        },
+        "quantity": 300.0,
+        "average_cost": 98.0,
+        "current_price": 101.3
+      },
+      {
+        "asset": {
+          "ticker": "GLDX",
+          "name": "Gold Trust",
+          "asset_class": "commodity",
+          "sector": "Commodities",
+          "currency": "USD"
+        },
+        "quantity": 60.0,
+        "average_cost": 170.0,
+        "current_price": 205.75
+      },
+      {
+        "asset": {
+          "ticker": "REIT",
+          "name": "Metro Property Trust",
+          "asset_class": "real_estate",
+          "sector": "Real Estate",
+          "currency": "USD"
+        },
+        "quantity": 150.0,
+        "average_cost": 84.0,
+        "current_price": 79.6
+      }
+    ],
+    "transactions": []
+  }
+}

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "finance-portfolio-risk-platform"
+version = "1.0.0"
+description = "Dependency-free portfolio analytics and risk management platform (Python standard library only)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+keywords = ["portfolio", "risk", "var", "sharpe", "stress-testing", "monte-carlo", "finance"]
+dependencies = []
+
+[project.scripts]
+finance-risk = "finance_risk_platform.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
