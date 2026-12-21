@@ -153,3 +153,14 @@ make test
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+
+---
+
+## 🖼️ Project Snapshot
+
+![Portfolio Risk Platform cover](https://capsule-render.vercel.app/api?type=waving&color=0:1e3c72,100:2a5298&height=160&section=header&text=Portfolio%20Risk%20Platform&fontSize=38&fontColor=ffffff&animation=fadeIn)
+
+![Portfolio Risk Platform repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=finance-portfolio-risk-platform&theme=tokyonight&hide_border=true)
+
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
