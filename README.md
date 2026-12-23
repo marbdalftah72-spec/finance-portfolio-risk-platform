@@ -40,7 +40,7 @@ command-line interface.
 No installation or dependencies are required:
 
 ```bash
-cd project11-finance-portfolio-risk-platform
+cd finance-portfolio-risk-platform
 export PYTHONPATH=src
 
 python3 -m finance_risk_platform demo
